@@ -1,0 +1,934 @@
+/* Reset + Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #000000;
+}
+
+/*----------- Main Grid Layout ----------*/
+.container {
+  display: grid;
+  grid-template-columns: 26.2rem 1fr;
+  grid-template-rows: 3.1rem 1fr 4.5rem;
+  color: white;
+  height: 100vh;
+  gap: 0.5rem;
+  padding: 0.5rem;
+}
+
+.header {
+  grid-column: 1/3;
+  grid-row: 1/2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sidebar {
+  grid-column: 1/2;
+  grid-row: 2/3;
+  background-color: #121212;
+  border-radius: 7px;
+  height: calc(auto - 60px); /* 60px footer space adjust */
+  overflow-y: auto;
+
+  /* Hide scrollbar for Webkit (Chrome, Edge, Safari) */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+
+.sidebar-scroll::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+.content {
+  grid-column: 2/3;
+  grid-row: 2/3;
+  height: calc(auto - 60px); /* 60px footer space adjust */
+  overflow-y: auto;
+  /* padding: 0.9rem; */
+  border-radius: 7px;
+  background: linear-gradient(
+    to bottom,
+    #2e2657 0%,
+    /* top color with transparency */ #2e2657 10%,
+    /* gradually less transparent */ rgba(18, 18, 18, 0.2) 30%,
+    /* mid section, almost transparent */ #121212 100%
+      /* bottom solid dark color */
+  );
+}
+
+.footer {
+  grid-column: 1/3;
+  grid-row: 3/4;
+}
+
+/* ------------Header Nav------------ */
+.logo {
+  margin-left: 1rem;
+}
+
+.searchbar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: 2rem;
+}
+
+.searchbar i {
+  background-color: #1f1f1f;
+  border-radius: 50%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #999797;
+  transition: background-color 0.2s ease;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 25px;
+  padding: 0.5rem 0.8rem;
+  background: #1f1f1f;
+  width: 450px;
+  border: 1px solid transparent;
+  transition: border 0.2s ease;
+}
+
+.search:focus-within {
+  border: 2px solid #ccc;
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0.3rem;
+  font-size: 1rem;
+  font-weight: 500;
+  background: transparent;
+  color: white;
+  border-right: 1px solid whitesmoke;
+}
+
+.search img {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  filter: brightness(0) invert(1);
+}
+
+/* ------------Buttons------------ */
+.login {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+.premiumbtn {
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 0.3rem 1rem;
+  border-radius: 30px;
+  border: none;
+  background-color: white;
+  color: #333;
+  cursor: pointer;
+  margin-right: 0.7rem;
+  transition: background-color 0.3s ease;
+}
+
+.premiumbtn:hover {
+  background-color: #ddd;
+}
+
+.installbtn {
+  padding: 0.5rem 1rem;
+  border-radius: 30px;
+  border: none;
+  margin-right: 0.9rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  background-color: black;
+  color: #999797;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.installbtn:hover {
+  background-color: #222;
+  color: white;
+}
+
+.fa-bell,
+.fa-user-group {
+  margin-right: 1rem;
+  color: #999797;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.fa-bell:hover,
+.fa-user-group:hover {
+  color: white;
+}
+
+/* ------------User Avatar------------ */
+.outer-circle {
+  background-color: #1f1f1f;
+  border-radius: 50%;
+  padding: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.outer-circle:hover {
+  background-color: #333;
+}
+
+.userbtn {
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #7b4a31;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.userbtn:hover {
+  background-color: #a15f44;
+}
+/* ----------Sidebar Start------- */
+.lib {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.lib-hide {
+  display: flex;
+  justify-content: center;
+  margin: 0.5rem;
+  padding: 0.5rem;
+  align-items: center;
+  cursor: pointer;
+}
+.lib-hide i {
+  margin-right: 0.5rem;
+}
+
+.fa-down-left-and-up-right-to-center {
+  display: none; /* default hidden */
+  transform: translateX(-50px); /* start slightly left */
+  transition: all 0.5s ease;
+}
+
+.lib:hover .fa-down-left-and-up-right-to-center {
+  display: block; /* hover pe visible */
+  opacity: 1; /* fully visible on hover */
+  transform: translateX(0);
+}
+.lib-hide {
+  font-size: 1rem;
+  font-weight: bold;
+}
+.lib-btn {
+  padding: 1rem;
+}
+.plusbtn {
+  padding: 0.5rem 1rem 0.5rem 1rem;
+  border-radius: 2rem;
+  border: none;
+  margin-right: 0.3rem;
+  background-color: #1f1f1f;
+  color: white;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  transform: scale(1);
+}
+
+.fa-plus {
+  margin-right: 0.3rem;
+}
+.fa-up-right-and-down-left-from-center:hover {
+  width: 2rem;
+  height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.fa-up-right-and-down-left-from-center:hover {
+  border-radius: 50%;
+  background-color: #333;
+  cursor: pointer;
+}
+.playlist-more {
+  display: flex;
+  padding: 0.2rem 0.5rem 0.2rem 0.5rem;
+  align-items: center;
+}
+
+/* Individual playlist item */
+.playlist {
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-radius: 0.7rem; /* rounded corners */
+  padding: 0.3rem 0.6rem; /* left-right thoda zyada space */
+  background-color: #333;
+  color: #fff; /* text color white */
+  cursor: pointer;
+  display: inline-flex; /* text center vertically */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover effect */
+.playlist:hover {
+  background-color: #2e2657;
+  /* hover color */ /* thoda enlarge */
+}
+
+.search-recent {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.7rem 1rem 0.7rem 1rem;
+  color: #999797;
+  font-weight: 500;
+}
+.playlisttype-1 {
+  display: flex;
+  padding: 0.7rem 1rem 0.7rem 1rem;
+  gap: 10px;
+}
+.playlisttype-1:hover {
+  background-color: #2e2657;
+  cursor: pointer;
+}
+.playlistname {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.total-song {
+  color: #999797;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.playlist-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 7px;
+}
+.content-playlist-wrapper {
+  position: relative;
+  height: 100vh;
+  overflow: hidden; /* wrapper scroll ko control kare */
+}
+
+.background {
+  position: fixed; /* background fixed rahe */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #333; /* ya image bhi laga sakte ho */
+  opacity: 0.2; /* transparency */
+  z-index: 0;
+}
+
+.content-playlist {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  z-index: 1; /* background ke upar */
+  overflow-y: auto; /* sirf vertical scroll */
+  overflow-x: hidden;
+  padding: 0.5rem 1rem 0.5rem 2rem;
+}
+.content-page-playlist {
+  background-color: rgba(121, 119, 119, 0.5); /* #333 with 50% transparency */
+  padding: 0.3rem 1rem 0.3rem 1rem;
+  border-radius: 1rem;
+}
+
+.content-page-playlist:hover {
+  color: black;
+  background-color: white;
+  cursor: pointer;
+}
+
+.playlist-more {
+  display: flex;
+  gap: 0.8rem;
+  padding: 0.5rem 0 0 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  z-index: 2;
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto; /* scrollable content */
+  padding-right: 0.3rem;
+}
+
+/* Optional scrollbar hide */
+.content-playlist::-webkit-scrollbar {
+  width: 0.3rem;
+}
+.content-playlist::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 0.3rem;
+}
+.content-playlist::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.content-playlist-img {
+  width: 3.7rem;
+  height: 3.7rem;
+}
+.playlisttype-2 {
+  font-weight: 500;
+  background-color: rgba(121, 119, 119, 0.3);
+  width: 20.9rem;
+  height: 3.7rem;
+  border-radius: 0.2rem;
+  display: flex; /* flexbox apply */
+  align-items: center; /* vertical center */
+  padding-left: 0;
+  gap: 20px;
+}
+.playlisttype-2:hover {
+  cursor: pointer;
+  background-color: rgba(121, 119, 119, 0.6);
+}
+.Wrap-List {
+  padding-top: 0.7rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.content-Part2 {
+  display: grid;
+  grid-template-columns: 30rem 1fr;
+  grid-template-rows: 21.5rem;
+  gap: 2rem; /* optional: gap between grid items */
+  width: 100%;
+}
+
+.gettingstarted {
+  grid-column: 1 / 2; /* column 1 se start, column 2 pe end */
+  grid-row: 1 / 2; /* row 1 se start, row 2 pe end */
+  margin-top: 3rem;
+}
+
+.madeforuser {
+  grid-column: 2 / 3;
+  grid-row: 1 / 2;
+  background-color: #2c5726;
+}
+.getting-tilte {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.gettingnext {
+  display: flex;
+  justify-content: space-between;
+}
+.fa-arrow-left {
+  margin-right: 0.5rem;
+  cursor: not-allowed;
+}
+.fa-arrow-right {
+  cursor: pointer;
+}
+.gettingbanner {
+  display: flex;
+  justify-content: space-between;
+  width: 30rem;
+  height: 15rem;
+  margin-top: 1.5rem;
+  background: linear-gradient(to bottom, #a98a00, #4e3900);
+  border-radius: 0.5rem;
+}
+.bannertx {
+  padding: 0.8rem;
+}
+
+.banner-name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.23rem;
+}
+.onboard-image img {
+  width: 14rem;
+  height: 14rem;
+}
+.banner-namedis1 {
+  color: #dbbe55;
+  font-weight: 500;
+}
+.onboard-btn {
+  margin-top: 5.5rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+.onboard-btn button {
+  cursor: pointer;
+}
+.onborad-search {
+  font-weight: 700;
+  background-color: #3be477;
+  padding: 0.5rem 1rem 0.5rem 1rem;
+  border: none;
+  border-radius: 1rem;
+}
+.onboard-text {
+  color: #ebcb55;
+  font-weight: 500;
+}
+.onboard-text:hover {
+  color: white;
+  transform: scale(1.03); /* 1.5x bada hoga */
+  cursor: pointer;
+  transition: all 0.3s ease; /* smooth animation ke liye */
+}
+
+/* Made For User */
+
+.made-foruser {
+  margin-top: 1.5rem;
+  width: 100%;
+}
+.made-for {
+  font-size: 0.8rem;
+  color: #9b9595;
+  font-weight: 500;
+}
+.stared-all {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.2 1rem 0.2 0.2;
+}
+.name-user {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+}
+.showallbtn {
+  font-weight: 500;
+  color: #999797;
+}
+.showallbtn:hover,
+.name-user:hover {
+  color: white;
+  text-decoration: underline;
+  cursor: pointer;
+  opacity: 0.8;
+}
+.user-song {
+  display: flex;
+  width: 100%;
+  height: 15rem;
+  margin-top: 1.9rem;
+  border-radius: 0.5rem;
+}
+
+.user-fav-song {
+  width: 11rem;
+  padding: 0.5rem;
+  height: 15rem;
+  border-radius: 0.5rem;
+}
+.user-fav-song:hover {
+  padding: 0.3rem;
+  background-color: rgba(121, 119, 119, 0.2);
+  cursor: pointer;
+}
+
+.user-img {
+  border-radius: 0.5rem;
+  width: 10rem;
+  height: 10rem;
+  margin-bottom: 0.5rem;
+}
+.user-song-title {
+  font-weight: 500;
+  color: #999797;
+}
+
+.player {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.player i:hover {
+  cursor: not-allowed;
+}
+.timeline {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+  gap: 0.5rem;
+}
+.timeline span {
+  font-size: 0.8rem;
+}
+.timeline input[type="range"] {
+  -webkit-appearance: none; /* default style hata do */
+  appearance: none;
+  width: 40rem;
+  height: 0.2rem;
+  background: #444; /* track ka background */
+  border-radius: 5px;
+}
+.timeline input[type="range"]::-webkit-slider-runnable-track {
+  height: 0.2rem;
+  background: linear-gradient(to right, #999797, #444); /* green + dark */
+  border-radius: 5px;
+  cursor: not-allowed;
+}
+
+/* Track (line) */
+.timeline input[type="range"]::-webkit-slider-runnable-track:hover {
+  height: 0.2rem;
+  background: linear-gradient(to right, #1db954, #444); /* green + dark */
+  border-radius: 5px;
+}
+
+/* Thumb (circle jo move hota hai) */
+.timeline input[type="range"]::-webkit-slider-thumb {
+  height: 14px;
+  width: 14px;
+  background: #999797;
+  border-radius: 50%;
+  border: none;
+  margin-top: -0.45rem; /* center align kare track ke upar */
+}
+.timeline input[type="range"]::-webkit-slider-thumb:hover {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  width: 14px;
+  background: #1db954; /* Spotify green */
+  border-radius: 50%;
+  border: none;
+  margin-top: -0.45rem; /* center align kare track ke upar */
+}
+
+/* --------------Media Query---------------- */
+
+@media (max-width: 1215px) {
+  .container {
+    grid-template-columns: 19.2rem 1fr;
+  }
+  .playlist-podcast,
+  .premiumbtn {
+    display: none;
+  }
+}
+
+@media (max-width: 1077px) {
+  .playlisttype-2 {
+    width: 10.9rem;
+    height: 3.7rem;
+  }
+  .timeline input[type="range"] {
+    width: 30rem;
+  }
+}
+
+@media (max-width: 897px) {
+  .playlisttype-2 {
+    width: 8.9rem;
+    height: 3.7rem;
+  }
+  .container {
+    grid-template-columns: 15.2rem 1fr;
+  }
+  .lib-btn,
+  .installbtn,
+  .foruseronly {
+    display: none;
+  }
+  .timeline input[type="range"] {
+    width: 20rem;
+  }
+}
+@media (max-width: 796px) {
+  .searchbar {
+    display: none;
+  }
+  .sidebar {
+    display: none;
+  }
+  .container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3.1rem 1fr;
+  }
+}
+@media (max-width: 556px) {
+  .getting-tilte {
+    font-size: 1.3rem;
+  }
+  .fa-arrow-left,
+  .fa-arrow-right {
+    display: none;
+  }
+
+  .gettingbanner {
+    display: flex;
+    justify-content: space-between;
+    width: 22rem;
+    height: 15rem;
+    margin-top: 1rem;
+    background: linear-gradient(to bottom, #a98a00, #4e3900);
+    border-radius: 0.5rem;
+  }
+  .bannertx {
+    padding: 0.8rem;
+  }
+
+  .banner-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.1rem;
+  }
+  .onboard-image img {
+    width: 10rem;
+    height: 10rem;
+  }
+  .banner-namedis1 {
+    color: #dbbe55;
+    font-weight: 500;
+  }
+  .onboard-btn {
+    margin-top: 2.5rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+  .onboard-btn button {
+    cursor: pointer;
+  }
+  .onborad-search {
+    font-weight: 700;
+    background-color: #3be477;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    border: none;
+    border-radius: 1rem;
+  }
+  .onboard-text {
+    color: #ebcb55;
+    font-weight: 500;
+  }
+  .onboard-text:hover {
+    color: white;
+    transform: scale(1.03); /* 1.5x bada hoga */
+    cursor: pointer;
+    transition: all 0.3s ease; /* smooth animation ke liye */
+  }
+
+  /* Made For User */
+
+  .made-foruser {
+    margin-top: 1.5rem;
+    width: 100%;
+  }
+  .stared-all {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.2rem 1rem 0.2rem 0.2rem;
+  }
+  .name-user {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+  }
+  .showallbtn {
+    font-weight: 500;
+    color: #999797;
+  }
+  .showallbtn:hover,
+  .name-user:hover {
+    color: white;
+    text-decoration: underline;
+    cursor: pointer;
+    opacity: 0.8;
+  }
+  .user-song {
+    display: flex;
+    width: 100%;
+    height: 14rem;
+    margin-top: 1.9rem;
+    border-radius: 0.5rem;
+  }
+
+  .user-fav-song {
+    width: 6rem;
+    padding: 0.5rem;
+    height: 10rem;
+    border-radius: 0.5rem;
+  }
+  .user-fav-song:hover {
+    padding: 0.3rem;
+    background-color: rgba(121, 119, 119, 0.2);
+    cursor: pointer;
+  }
+
+  .user-img {
+    border-radius: 0.5rem;
+    width: 5rem;
+    height: 5rem;
+    margin-bottom: 0.5rem;
+  }
+  .user-song-title {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #999797;
+  }
+  .content-playlist {
+    padding: 0.5rem 1rem 0.5rem 1.5rem;
+  }
+}
+
+@media (max-width: 422px) {
+  .playlisttype-2 {
+    width: 15.9rem;
+  }
+  .content-playlist {
+    padding: 0.5rem 1rem 0.5rem 0.8rem;
+  }
+
+  .getting-tilte {
+    font-size: 1.2rem;
+  }
+  .fa-arrow-left,
+  .fa-arrow-right {
+    display: none;
+  }
+
+  .gettingbanner {
+    width: 16rem;
+  }
+  .bannertx {
+    padding: 0.4rem;
+  }
+
+  .banner-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: -0.1rem;
+  }
+  .onboard-image img {
+    object-fit: contain;
+    width: 6rem;
+    height: 8rem;
+  }
+  .banner-namedis1 {
+    color: #dbbe55;
+    font-weight: 500;
+    margin-top: 0.5rem;
+  }
+  .onboard-btn {
+    margin-top: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .onboard-btn button {
+    cursor: pointer;
+  }
+  .onborad-search {
+    font-weight: 700;
+    background-color: #3be477;
+    padding: 0.4rem 0.9rem 0.4rem 0.9rem;
+    border: none;
+    border-radius: 1rem;
+  }
+  .onboard-text {
+    color: #ebcb55;
+    font-weight: 500;
+  }
+  .onboard-text:hover {
+    color: white;
+    transform: scale(1.03); /* 1.5x bada hoga */
+    cursor: pointer;
+    transition: all 0.3s ease; /* smooth animation ke liye */
+  }
+
+  /* Made For User */
+  .stared-all {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.1rem 0.8rem 0.1rem 0.1rem;
+  }
+  .name-user {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+  }
+  .showallbtn {
+    font-weight: 500;
+    color: #999797;
+  }
+  .showallbtn:hover,
+  .name-user:hover {
+    color: white;
+    text-decoration: underline;
+    cursor: pointer;
+    opacity: 0.8;
+  }
+
+  .user-fav-song {
+    width: 5.5rem;
+    padding: 0.4rem;
+    height: 11rem;
+    border-radius: 0.5rem;
+  }
+
+  .user-fav-song:hover {
+    padding: 0.5rem;
+    background-color: rgba(121, 119, 119, 0.2);
+    cursor: pointer;
+  }
+
+  .user-img {
+    border-radius: 0.5rem;
+    width: 5rem;
+    height: 5rem;
+    margin-bottom: 0.5rem;
+  }
+}
+.footer {
+  position: fixed; /* hamesha fixed rahega */
+  bottom: 0; /* neeche chipka rahega */
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: black;
+}

@@ -1,0 +1,935 @@
+<!-- Spotify UI Clone Using Html & Css (10th Sep 2025) -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Spotify</title>
+  </head>
+  <body>
+    <!-- Creating Grid -->
+    <main class="main">
+      <div class="container">
+        <!-- Header -->
+        <div class="header">
+          <!-- Logo -->
+          <div class="logo">
+            <i class="fa-brands fa-spotify fa-2xl"></i>
+          </div>
+
+          <!-- Search Bar -->
+          <div class="searchbar">
+            <i class="fa-regular fa-house fa-xl"></i>
+            <div class="search">
+              <img src="assets/Search .png" alt="home" class="left-logo" />
+              <input type="text" placeholder="What do you want to play?" />
+              <img src="assets/Browse.png" alt="user" class="right-logo" />
+            </div>
+          </div>
+
+          <!-- Login Section -->
+          <div class="login">
+            <button class="premiumbtn">Explore Premium</button>
+            <button class="installbtn">
+              <i class="fa-solid fa-download"></i> Install App
+            </button>
+            <i class="fa-solid fa-bell"></i>
+            <i class="fa-solid fa-user-group"></i>
+            <div class="outer-circle">
+              <button class="userbtn">A</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+          <div class="lib">
+            <div class="lib-hide">
+              <i
+                class="fa-solid fa-down-left-and-up-right-to-center fa-lg"
+                style="color: #999797"
+              ></i>
+              <p>Your Library</p>
+            </div>
+            <div class="lib-btn">
+              <button class="plusbtn">
+                <i class="fa-solid fa-plus fa-lg" style="color: #999797"></i>
+                Create
+              </button>
+              <i
+                class="fa-solid fa-up-right-and-down-left-from-center fa-sm"
+                style="color: #999797"
+              ></i>
+            </div>
+          </div>
+          <!-- Playlist & Many More -->
+          <div class="playlist-more">
+            <p class="playlist">Playlist</p>
+            <p class="playlist">Artists</p>
+            <p class="playlist">Albums</p>
+            <p class="playlist playlist-podcast">Podcasts & Shows</p>
+          </div>
+          <div class="song-list">
+            <!-- Recent Name Start -->
+            <div class="search-recent">
+              <i
+                class="fa-solid fa-magnifying-glass"
+                style="color: #999797"
+              ></i>
+              <div class="recent">
+                <p>
+                  Recents
+                  <i class="fa-solid fa-bars" style="color: #999797"></i>
+                </p>
+              </div>
+            </div>
+            <!-- Recent Name End-->
+            <!-- Song-List Start  -->
+            <div class="song-playlist">
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/likes.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 2nd PlayList -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/band.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">2 Numbari Lofi</p>
+                  <p class="total-song">Single.Masoom Sharma</p>
+                </div>
+              </div>
+              <!-- 3rd Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/lakhya.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Motivational Songs</p>
+                  <p class="total-song">Energy.Alpha songs</p>
+                </div>
+              </div>
+              <!-- 4th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/fighter.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Fighter Songs</p>
+                  <p class="total-song">Fighter.R songs</p>
+                </div>
+              </div>
+              <!-- 5th Playlist -->
+              <div class="playlisttype-1">
+                <img
+                  class="playlist-img"
+                  src="assets/motivationl.jpeg"
+                  alt=""
+                />
+                <div class="songinfo">
+                  <p class="playlistname">Alpha Songs</p>
+                  <p class="total-song">Aplha.512 songs</p>
+                </div>
+              </div>
+              <!-- 6th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 7th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 8rd Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 9th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 10th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist -->
+              <!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-1">
+                <img class="playlist-img" src="assets/card2img.jpeg" alt="" />
+                <div class="songinfo">
+                  <p class="playlistname">Liked Songs</p>
+                  <p class="total-song">Playlist.406 songs</p>
+                </div>
+              </div>
+              <!-- 12th Playlist -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+          <div class="content-playlist">
+            <div class="playlist-more">
+              <p class="content-page-playlist">All</p>
+              <p class="content-page-playlist">Music</p>
+              <p class="content-page-playlist">Podcasts</p>
+            </div>
+
+            <!-- Songs -->
+            <div class="Wrap-List">
+              <!-- 1 Playlist --><!-- 11th Playlist -->
+              <div class="playlisttype-2">
+                <img
+                  class="content-playlist-img"
+                  src="assets/likes.jpeg"
+                  alt=""
+                />
+                <div class="songinfo">
+                  <p class="content-playlistname">Liked Songs</p>
+                </div>
+              </div>
+              <!-- 2 Playlist -->
+
+              <div class="playlisttype-2">
+                <img
+                  class="content-playlist-img"
+                  src="assets/Dailymix4.jpg"
+                  alt=""
+                />
+                <div class="songinfo">
+                  <p class="content-playlistname">Daily Mix 4</p>
+                </div>
+              </div>
+              <!-- 3 Playlist -->
+
+              <div class="playlisttype-2">
+                <img
+                  class="content-playlist-img"
+                  src="assets/Dailymix2.jpg"
+                  alt=""
+                />
+                <div class="songinfo">
+                  <p class="content-playlistname">Daily Mix 2</p>
+                </div>
+              </div>
+              <!-- 4 Playlist -->
+
+              <div class="playlisttype-2">
+                <img
+                  class="content-playlist-img"
+                  src="assets/Releaser.jpg"
+                  alt=""
+                />
+                <div class="songinfo">
+                  <p class="content-playlistname">Release Radar</p>
+                </div>
+              </div>
+              <!-- 4 Playlist End -->
+
+              <!-- Geting Started Content -->
+              <div class="content-Part2">
+                <!-- Started Content -->
+
+                <div class="gettingstarted">
+                  <div class="gettingnext">
+                    <div class="titl">
+                      <p class="getting-tilte">Getting Started</p>
+                    </div>
+                    <div class="less-great">
+                      <i
+                        class="fa-solid fa-arrow-left"
+                        style="color: #999797"
+                      ></i>
+                      <i
+                        class="fa-solid fa-arrow-right"
+                        style="color: #dfdddd"
+                      ></i>
+                    </div>
+                  </div>
+                  <div class="gettingbanner">
+                    <div class="bannertx">
+                      <p class="banner-name">1.Start playing</p>
+                      <p class="banner-namedis1">
+                        Search, browse, and play your favorite artists and
+                        creators.
+                      </p>
+                      <div class="onboard-btn">
+                        <button class="onborad-search">Search</button>
+                        <p class="onboard-text">Show more tips</p>
+                      </div>
+                    </div>
+                    <div class="onboard-image">
+                      <img
+                        src="assets/onboarding-card-start-playing.png"
+                        alt=""
+                      />
+                    </div>
+                  </div>
+                </div>
+                <!-- Made For User  -->
+                <div class="made-foruser foruseronly">
+                  <div class="started-name">
+                    <p class="made-for">Made For</p>
+                    <div class="stared-all">
+                      <div class="name-user">
+                        <p>Ankit</p>
+                      </div>
+                      <div class="showallbtn">
+                        <p>Show All</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="user-song">
+                    <!-- User Musisc: 1 -->
+                    <div class="user-fav-song">
+                      <div class="song-img">
+                        <img
+                          src="assets/Discover.png"
+                          alt=""
+                          class="user-img"
+                        />
+                      </div>
+                      <div class="song-title">
+                        <p class="user-song-title">
+                          Your shortcut to hidden gems,deep
+                        </p>
+                      </div>
+                    </div>
+
+                    <!-- User Musisc: 2 -->
+                    <div class="user-fav-song">
+                      <div class="song-img">
+                        <img src="assets/Mix-1.png" alt="" class="user-img" />
+                      </div>
+                      <div class="song-title">
+                        <p class="user-song-title">
+                          Your shortcut to hidden gems,deep
+                        </p>
+                      </div>
+                    </div>
+                    <!-- User Musisc: 3 -->
+                    <div class="user-fav-song">
+                      <div class="song-img">
+                        <img src="assets/Mix-3.png" alt="" class="user-img" />
+                      </div>
+                      <div class="song-title">
+                        <p class="user-song-title">
+                          Your shortcut to hidden gems,deep
+                        </p>
+                      </div>
+                    </div>
+                    <!-- User Musisc: 4 -->
+                    <div class="user-fav-song">
+                      <div class="song-img">
+                        <img src="assets/Mix-5.png" alt="" class="user-img" />
+                      </div>
+                      <div class="song-title">
+                        <p class="user-song-title">
+                          Your shortcut to hidden gems,deep
+                        </p>
+                      </div>
+                    </div>
+                    <!-- User Musisc: 5 -->
+                    <div class="user-fav-song">
+                      <div class="song-img">
+                        <img src="assets/Mix-6.png" alt="" class="user-img" />
+                      </div>
+                      <div class="song-title">
+                        <p class="user-song-title">
+                          Your shortcut to hidden gems,deep
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- For User End   -->
+              </div>
+            </div>
+
+            <!-- Main Content Next Option -->
+
+            <!-- Made For User  -->
+            <div class="made-foruser">
+              <div class="started-name">
+                <div class="stared-all">
+                  <div class="name-user">
+                    <p>Recentely Played</p>
+                  </div>
+                  <div class="showallbtn">
+                    <p>Show All</p>
+                  </div>
+                </div>
+              </div>
+              <div class="user-song">
+                <!-- User Musisc: 1 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Allu-arjun.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+
+                <!-- User Musisc: 2 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/BollyDance.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 3 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Bollywood.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 4 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/90s.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 5 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/all.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 6 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/bhakti.jpeg" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- For User End   -->
+
+            <!-- Main Content Option 3 -->
+
+            <!-- Made For User  -->
+            <div class="made-foruser">
+              <div class="started-name">
+                <div class="stared-all">
+                  <div class="name-user">
+                    <p>Jump Back In</p>
+                  </div>
+                  <div class="showallbtn">
+                    <p>Show All</p>
+                  </div>
+                </div>
+              </div>
+              <div class="user-song">
+                <!-- User Musisc: 1 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/motivation.jpeg" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+
+                <!-- User Musisc: 2 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img
+                      src="assets/motivationl.jpeg"
+                      alt=""
+                      class="user-img"
+                    />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 3 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Mix-5.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 4 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Bollywood.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 5 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Sonu.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 6 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/BollyDance.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+
+                <!-- User Musisc: 7 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Allu-arjun.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- For User End   -->
+
+            <!-- Main Content Option 3 -->
+
+            <!-- Made For User  -->
+            <div class="made-foruser">
+              <div class="started-name">
+                <div class="stared-all">
+                  <div class="name-user">
+                    <p>Throwback</p>
+                  </div>
+                  <div class="showallbtn">
+                    <p>Show All</p>
+                  </div>
+                </div>
+              </div>
+              <div class="user-song">
+                <!-- User Musisc: 1 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Discover.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+
+                <!-- User Musisc: 2 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/card4img.jpeg" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 3 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Mix-3.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 4 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Mix-5.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+
+                <!-- User Musisc: 5 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Sonu.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+
+                <!-- User Musisc: 6 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Saiyara.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- For User End   -->
+
+            <!-- Main Content Option 4 -->
+            <!-- Made For User  -->
+            <div class="made-foruser">
+              <div class="started-name">
+                <div class="stared-all">
+                  <div class="name-user">
+                    <p>India's Best</p>
+                  </div>
+                  <div class="showallbtn">
+                    <p>Show All</p>
+                  </div>
+                </div>
+              </div>
+              <div class="user-song">
+                <!-- User Musisc: 1 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/sufi.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+
+                <!-- User Musisc: 2 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Mix-1.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 3 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Discover.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 4 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Mix-5.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 5 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Mix-6.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- For User End   -->
+
+            <!-- Main Content Option 5 -->
+
+            <!-- Made For User  -->
+            <div class="made-foruser">
+              <div class="started-name">
+                <div class="stared-all">
+                  <div class="name-user">
+                    <p>Editior's Pick</p>
+                  </div>
+                  <div class="showallbtn">
+                    <p>Show All</p>
+                  </div>
+                </div>
+              </div>
+              <div class="user-song">
+                <!-- User Musisc: 1 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/card5img.jpeg" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+
+                <!-- User Musisc: 2 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Dailymix2.jpg" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 3 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/BollyDance.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+                <!-- User Musisc: 4 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/Allu-arjun.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+
+                <!-- User Musisc: 5 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/AllOut.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+
+                <!-- User Musisc: 6 -->
+                <div class="user-fav-song">
+                  <div class="song-img">
+                    <img src="assets/all.png" alt="" class="user-img" />
+                  </div>
+                  <div class="song-title">
+                    <p class="user-song-title">
+                      Your shortcut to hidden gems,deep
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- For User End   -->
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+          <!-- Start Music Player -->
+          <div class="music-player">
+            <div class="player">
+              <i class="fa-solid fa-shuffle" style="color: #999797"></i>
+              <i class="fa-solid fa-backward-step" style="color: #999797"></i>
+              <i class="fa-solid fa-play" style="color: #999797"></i>
+              <i class="fa-solid fa-forward-step" style="color: #999797"></i>
+              <i class="fa-solid fa-rotate-right" style="color: #999797"></i>
+            </div>
+            <div class="timeline">
+              <span>00.01</span>
+              <input type="range" min="0" max="100" value="0" />
+              <span>05.09</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
